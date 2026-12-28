@@ -1,9 +1,9 @@
 # foundation-gate.yml — runs the shared foundation gate (secret-scan + file-size + skill-validate).
 #
 # This repo is PUBLIC; the shared checks repo is PRIVATE, and GitHub Actions does NOT allow a public
-# repo to consume a private repo's reusable workflow. So the executable gate is vendored verbatim at
+# repo to consume a private repo's reusable workflow. So the executable gate is copied to
 # ./.github/workflows/_checks.yml (mirrors the shared checks.yml@v1). Keep the
-# two byte-synced on every v1.x bump — this is the one path where consume-not-copy is structurally
+# two in sync on every v1.x bump — this is the one path where consume-not-copy is structurally
 # impossible. `.foundation-version` pins the major (v1).
 name: foundation-gate
 
