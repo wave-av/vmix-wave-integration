@@ -83,8 +83,6 @@ Function allowlist: `Cut`, `Fade`, `Stinger1`/`2`, `Wipe`, `StartStreaming`, `St
 
 Non-listed functions return 400. vMix exposes hundreds of functions including destructive ones (e.g. `Quit`, `ScriptStop`); the allowlist is intentionally narrow. <!-- # guard:allow descriptive prose about third-party API behavior -->
 
-Full plan: `~/claude-hub/.claude/plans/wave-on-prem-layer/plan.md` (W5 line).
-
 ## Reporting issues
 
 Security: open a private advisory at
